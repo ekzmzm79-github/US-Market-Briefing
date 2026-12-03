@@ -1,0 +1,353 @@
+{
+ "generated_at_kst": "2026-12-04T07:06+09:00",
+ "as_of": "2026-12-03",
+ "state": {
+  "current": "정상",
+  "since": "2026-12-03",
+  "sessions_in_state": 1,
+  "previous": "경계",
+  "reasons": []
+ },
+ "index": {
+  "name": "S&P 500",
+  "date": "2026-12-03",
+  "close": 7405.98,
+  "chg_1d_pct": 0.06,
+  "ath": 7818.93,
+  "ath_date": "2026-10-06",
+  "dd_ath": -5.28,
+  "new_ath_today": false,
+  "cycle_peak": 7818.93,
+  "cycle_peak_date": "2026-10-06",
+  "dd_cycle": -5.28,
+  "to_correction_pp": 4.72,
+  "to_bear_pp": 14.72,
+  "down_streak": 0
+ },
+ "trend": {
+  "sma50": 7569.13,
+  "sma200": 7365.08,
+  "above_sma50": false,
+  "sma50_streak": 24,
+  "above_sma200": true,
+  "sma200_streak": 3,
+  "gap_sma200_pct": 0.56,
+  "sma50_above_sma200": true,
+  "last_cross": {
+   "type": "골든크로스",
+   "date": "2025-07-01"
+  }
+ },
+ "momentum": {
+  "rsi14": 49.5,
+  "macd": -68.31,
+  "macd_signal": -93.27,
+  "macd_hist": 24.96,
+  "adx14": 27.0
+ },
+ "volatility": {
+  "vix": 18.46,
+  "band": "평온",
+  "chg_1d": 0.08,
+  "date": "2026-12-03"
+ },
+ "macro": {
+  "us10y": {
+   "value": 5.07,
+   "date": "2026-12-02",
+   "chg_20d": 0.16,
+   "chg_1d": 0.01
+  },
+  "us2y": {
+   "value": 4.86,
+   "date": "2026-12-02",
+   "chg_20d": 0.27,
+   "chg_1d": 0.02
+  },
+  "spread_10y2y": {
+   "value": 0.21,
+   "date": "2026-12-02",
+   "chg_20d": -0.11,
+   "chg_1d": -0.01,
+   "inverted": false
+  },
+  "hy_spread": {
+   "value": 3.48,
+   "date": "2026-12-02",
+   "chg_20d": 0.16,
+   "chg_1d": -0.03,
+   "warning": false
+  },
+  "dxy": {
+   "value": 105.049,
+   "date": "2026-12-03",
+   "chg_20d": 3.486,
+   "chg_1d": 0.199
+  }
+ },
+ "ammo": {
+  "basis": "ath",
+  "drawdown": -5.28,
+  "tiers": [
+   {
+    "drawdown_pct": -20,
+    "share": "1/3",
+    "reached": false,
+    "distance_pp": 14.72
+   },
+   {
+    "drawdown_pct": -30,
+    "share": "1/3",
+    "reached": false,
+    "distance_pp": 24.72
+   },
+   {
+    "drawdown_pct": -40,
+    "share": "나머지",
+    "reached": false,
+    "distance_pp": 34.72
+   }
+  ],
+  "reached_count": 0,
+  "next": {
+   "drawdown_pct": -20,
+   "share": "1/3",
+   "reached": false,
+   "distance_pp": 14.72
+  }
+ },
+ "sessions": [
+  {
+   "date": "2026-11-19",
+   "close": 7175.83,
+   "chg_pct": -2.02,
+   "state": "경계",
+   "dd_cycle": -8.22,
+   "dd_ath": -8.22,
+   "vix": 28.44
+  },
+  {
+   "date": "2026-11-20",
+   "close": 6910.39,
+   "chg_pct": -3.7,
+   "state": "조정장",
+   "dd_cycle": -11.62,
+   "dd_ath": -11.62,
+   "vix": 35.89
+  },
+  {
+   "date": "2026-11-23",
+   "close": 7237.17,
+   "chg_pct": 4.73,
+   "state": "경계",
+   "dd_cycle": -7.44,
+   "dd_ath": -7.44,
+   "vix": 26.62
+  },
+  {
+   "date": "2026-11-24",
+   "close": 7201.09,
+   "chg_pct": -0.5,
+   "state": "경계",
+   "dd_cycle": -7.9,
+   "dd_ath": -7.9,
+   "vix": 26.36
+  },
+  {
+   "date": "2026-11-25",
+   "close": 7182.78,
+   "chg_pct": -0.25,
+   "state": "경계",
+   "dd_cycle": -8.14,
+   "dd_ath": -8.14,
+   "vix": 28.29
+  },
+  {
+   "date": "2026-11-27",
+   "close": 7297.49,
+   "chg_pct": 1.6,
+   "state": "경계",
+   "dd_cycle": -6.67,
+   "dd_ath": -6.67,
+   "vix": 23.81
+  },
+  {
+   "date": "2026-11-30",
+   "close": 7344.73,
+   "chg_pct": 0.65,
+   "state": "경계",
+   "dd_cycle": -6.06,
+   "dd_ath": -6.06,
+   "vix": 21.96
+  },
+  {
+   "date": "2026-12-01",
+   "close": 7404.2,
+   "chg_pct": 0.81,
+   "state": "경계",
+   "dd_cycle": -5.3,
+   "dd_ath": -5.3,
+   "vix": 19.26
+  },
+  {
+   "date": "2026-12-02",
+   "close": 7401.26,
+   "chg_pct": -0.04,
+   "state": "경계",
+   "dd_cycle": -5.34,
+   "dd_ath": -5.34,
+   "vix": 18.38
+  },
+  {
+   "date": "2026-12-03",
+   "close": 7405.98,
+   "chg_pct": 0.06,
+   "state": "정상",
+   "dd_cycle": -5.28,
+   "dd_ath": -5.28,
+   "vix": 18.46
+  }
+ ],
+ "recent_changes": [
+  {
+   "date": "2026-11-05",
+   "what": "상태",
+   "from": "정상",
+   "to": "경계"
+  },
+  {
+   "date": "2026-11-05",
+   "what": "VIX 구간",
+   "from": "평온",
+   "to": "보통"
+  },
+  {
+   "date": "2026-11-09",
+   "what": "VIX 구간",
+   "from": "보통",
+   "to": "평온"
+  },
+  {
+   "date": "2026-11-11",
+   "what": "상태",
+   "from": "경계",
+   "to": "정상"
+  },
+  {
+   "date": "2026-11-16",
+   "what": "VIX 구간",
+   "from": "평온",
+   "to": "보통"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "상태",
+   "from": "정상",
+   "to": "경계"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "200일선",
+   "from": "위",
+   "to": "아래"
+  },
+  {
+   "date": "2026-11-20",
+   "what": "상태",
+   "from": "경계",
+   "to": "조정장"
+  },
+  {
+   "date": "2026-11-20",
+   "what": "VIX 구간",
+   "from": "보통",
+   "to": "공포"
+  },
+  {
+   "date": "2026-11-23",
+   "what": "상태",
+   "from": "조정장",
+   "to": "경계"
+  },
+  {
+   "date": "2026-11-23",
+   "what": "VIX 구간",
+   "from": "공포",
+   "to": "보통"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "200일선",
+   "from": "아래",
+   "to": "위"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "VIX 구간",
+   "from": "보통",
+   "to": "평온"
+  },
+  {
+   "date": "2026-12-03",
+   "what": "상태",
+   "from": "경계",
+   "to": "정상"
+  }
+ ],
+ "sources": {
+  "index": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "last_date": "2026-12-03"
+  },
+  "vix": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "last_date": "2026-12-03"
+  },
+  "dxy": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "last_date": "2026-12-03"
+  },
+  "us10y": {
+   "ok": true,
+   "source": "FRED",
+   "last_date": "2026-12-02"
+  },
+  "us2y": {
+   "ok": true,
+   "source": "FRED",
+   "last_date": "2026-12-02"
+  },
+  "spread_10y2y": {
+   "ok": true,
+   "source": "FRED",
+   "last_date": "2026-12-02"
+  },
+  "hy_spread": {
+   "ok": true,
+   "source": "FRED",
+   "last_date": "2026-12-02"
+  }
+ },
+ "rules": {
+  "correction_pct": -10,
+  "bear_pct": -20,
+  "bull_rebound_pct": 20,
+  "alert": {
+   "below_sma200_days": 3,
+   "vix_level": 25,
+   "sma50_below_sma200": true,
+   "exit_calm_days": 3
+  },
+  "vix": {
+   "calm_max": 20,
+   "fear_min": 30
+  },
+  "credit": {
+   "level_pct": 5.0,
+   "change_20d_pp": 1.0
+  }
+ }
+}
