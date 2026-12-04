@@ -1,5 +1,5 @@
 {
- "generated_at_kst": "2026-12-04T07:06+09:00",
+ "generated_at_kst": "2026-12-04T19:47+09:00",
  "as_of": "2026-12-03",
  "state": {
   "current": "정상",
@@ -65,10 +65,10 @@
    "chg_1d": 0.02
   },
   "spread_10y2y": {
-   "value": 0.21,
-   "date": "2026-12-02",
-   "chg_20d": -0.11,
-   "chg_1d": -0.01,
+   "value": 0.22,
+   "date": "2026-12-03",
+   "chg_20d": -0.12,
+   "chg_1d": 0.01,
    "inverted": false
   },
   "hy_spread": {
@@ -79,10 +79,10 @@
    "warning": false
   },
   "dxy": {
-   "value": 105.049,
+   "value": 105.04,
    "date": "2026-12-03",
-   "chg_20d": 3.486,
-   "chg_1d": 0.199
+   "chg_20d": 3.477,
+   "chg_1d": 0.191
   }
  },
  "ammo": {
@@ -323,7 +323,7 @@
   "spread_10y2y": {
    "ok": true,
    "source": "FRED",
-   "last_date": "2026-12-02"
+   "last_date": "2026-12-03"
   },
   "hy_spread": {
    "ok": true,
