@@ -1,0 +1,350 @@
+{
+ "generated_at_kst": "2026-12-11T20:08+09:00",
+ "as_of": "2026-12-10",
+ "state": {
+  "current": "경계",
+  "since": "2026-12-08",
+  "sessions_in_state": 3,
+  "previous": "정상",
+  "reasons": [
+   "200일선 아래 5거래일째",
+   "VIX 26.2 (기준 25 이상)"
+  ]
+ },
+ "index": {
+  "name": "S&P 500",
+  "date": "2026-12-10",
+  "close": 7046.57,
+  "chg_1d_pct": -2.91,
+  "ath": 7818.93,
+  "ath_date": "2026-10-06",
+  "dd_ath": -9.88,
+  "new_ath_today": false,
+  "cycle_peak": 7818.93,
+  "cycle_peak_date": "2026-10-06",
+  "dd_cycle": -9.88,
+  "to_correction_pp": 0.12,
+  "to_bear_pp": 10.12,
+  "down_streak": 1
+ },
+ "trend": {
+  "sma50": 7521.68,
+  "sma200": 7373.26,
+  "above_sma50": false,
+  "sma50_streak": 29,
+  "above_sma200": false,
+  "sma200_streak": 5,
+  "gap_sma200_pct": -4.43,
+  "sma50_above_sma200": true,
+  "last_cross": {
+   "type": "골든크로스",
+   "date": "2025-07-01"
+  }
+ },
+ "momentum": {
+  "rsi14": 35.5,
+  "macd": -84.84,
+  "macd_signal": -80.5,
+  "macd_hist": -4.33,
+  "adx14": 30.4
+ },
+ "volatility": {
+  "vix": 26.23,
+  "band": "보통",
+  "chg_1d": 5.5,
+  "date": "2026-12-10"
+ },
+ "macro": {
+  "us10y": {
+   "value": 4.92,
+   "date": "2026-12-09",
+   "chg_20d": 0.04,
+   "chg_1d": -0.09
+  },
+  "us2y": {
+   "value": 4.78,
+   "date": "2026-12-09",
+   "chg_20d": 0.22,
+   "chg_1d": -0.05
+  },
+  "spread_10y2y": {
+   "value": 0.15,
+   "date": "2026-12-10",
+   "chg_20d": -0.1,
+   "chg_1d": 0.01,
+   "inverted": false
+  },
+  "hy_spread": {
+   "value": 3.65,
+   "date": "2026-12-09",
+   "chg_20d": 0.35,
+   "chg_1d": 0.05,
+   "warning": false
+  },
+  "dxy": {
+   "value": 105.67,
+   "date": "2026-12-10",
+   "chg_20d": 2.682,
+   "chg_1d": 0.975
+  }
+ },
+ "ammo": {
+  "basis": "ath",
+  "drawdown": -9.88,
+  "tiers": [
+   {
+    "drawdown_pct": -20,
+    "share": "1/3",
+    "reached": false,
+    "distance_pp": 10.12
+   },
+   {
+    "drawdown_pct": -30,
+    "share": "1/3",
+    "reached": false,
+    "distance_pp": 20.12
+   },
+   {
+    "drawdown_pct": -40,
+    "share": "나머지",
+    "reached": false,
+    "distance_pp": 30.12
+   }
+  ],
+  "reached_count": 0,
+  "next": {
+   "drawdown_pct": -20,
+   "share": "1/3",
+   "reached": false,
+   "distance_pp": 10.12
+  }
+ },
+ "sessions": [
+  {
+   "date": "2026-11-27",
+   "close": 7297.49,
+   "chg_pct": 1.6,
+   "state": "경계",
+   "dd_cycle": -6.67,
+   "dd_ath": -6.67,
+   "vix": 23.81
+  },
+  {
+   "date": "2026-11-30",
+   "close": 7344.73,
+   "chg_pct": 0.65,
+   "state": "경계",
+   "dd_cycle": -6.06,
+   "dd_ath": -6.06,
+   "vix": 21.96
+  },
+  {
+   "date": "2026-12-01",
+   "close": 7404.2,
+   "chg_pct": 0.81,
+   "state": "경계",
+   "dd_cycle": -5.3,
+   "dd_ath": -5.3,
+   "vix": 19.26
+  },
+  {
+   "date": "2026-12-02",
+   "close": 7401.26,
+   "chg_pct": -0.04,
+   "state": "경계",
+   "dd_cycle": -5.34,
+   "dd_ath": -5.34,
+   "vix": 18.38
+  },
+  {
+   "date": "2026-12-03",
+   "close": 7405.98,
+   "chg_pct": 0.06,
+   "state": "정상",
+   "dd_cycle": -5.28,
+   "dd_ath": -5.28,
+   "vix": 18.46
+  },
+  {
+   "date": "2026-12-04",
+   "close": 7297.07,
+   "chg_pct": -1.47,
+   "state": "정상",
+   "dd_cycle": -6.67,
+   "dd_ath": -6.67,
+   "vix": 21.67
+  },
+  {
+   "date": "2026-12-07",
+   "close": 7222.54,
+   "chg_pct": -1.02,
+   "state": "정상",
+   "dd_cycle": -7.63,
+   "dd_ath": -7.63,
+   "vix": 23.26
+  },
+  {
+   "date": "2026-12-08",
+   "close": 7257.08,
+   "chg_pct": 0.48,
+   "state": "경계",
+   "dd_cycle": -7.19,
+   "dd_ath": -7.19,
+   "vix": 21.83
+  },
+  {
+   "date": "2026-12-09",
+   "close": 7258.07,
+   "chg_pct": 0.01,
+   "state": "경계",
+   "dd_cycle": -7.17,
+   "dd_ath": -7.17,
+   "vix": 20.73
+  },
+  {
+   "date": "2026-12-10",
+   "close": 7046.57,
+   "chg_pct": -2.91,
+   "state": "경계",
+   "dd_cycle": -9.88,
+   "dd_ath": -9.88,
+   "vix": 26.23
+  }
+ ],
+ "recent_changes": [
+  {
+   "date": "2026-11-16",
+   "what": "VIX 구간",
+   "from": "평온",
+   "to": "보통"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "상태",
+   "from": "정상",
+   "to": "경계"
+  },
+  {
+   "date": "2026-11-17",
+   "what": "200일선",
+   "from": "위",
+   "to": "아래"
+  },
+  {
+   "date": "2026-11-20",
+   "what": "상태",
+   "from": "경계",
+   "to": "조정장"
+  },
+  {
+   "date": "2026-11-20",
+   "what": "VIX 구간",
+   "from": "보통",
+   "to": "공포"
+  },
+  {
+   "date": "2026-11-23",
+   "what": "상태",
+   "from": "조정장",
+   "to": "경계"
+  },
+  {
+   "date": "2026-11-23",
+   "what": "VIX 구간",
+   "from": "공포",
+   "to": "보통"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "200일선",
+   "from": "아래",
+   "to": "위"
+  },
+  {
+   "date": "2026-12-01",
+   "what": "VIX 구간",
+   "from": "보통",
+   "to": "평온"
+  },
+  {
+   "date": "2026-12-03",
+   "what": "상태",
+   "from": "경계",
+   "to": "정상"
+  },
+  {
+   "date": "2026-12-04",
+   "what": "200일선",
+   "from": "위",
+   "to": "아래"
+  },
+  {
+   "date": "2026-12-04",
+   "what": "VIX 구간",
+   "from": "평온",
+   "to": "보통"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "상태",
+   "from": "정상",
+   "to": "경계"
+  }
+ ],
+ "sources": {
+  "index": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "last_date": "2026-12-10"
+  },
+  "vix": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "last_date": "2026-12-10"
+  },
+  "dxy": {
+   "ok": true,
+   "source": "Yahoo Finance",
+   "last_date": "2026-12-10"
+  },
+  "us10y": {
+   "ok": true,
+   "source": "FRED",
+   "last_date": "2026-12-09"
+  },
+  "us2y": {
+   "ok": true,
+   "source": "FRED",
+   "last_date": "2026-12-09"
+  },
+  "spread_10y2y": {
+   "ok": true,
+   "source": "FRED",
+   "last_date": "2026-12-10"
+  },
+  "hy_spread": {
+   "ok": true,
+   "source": "FRED",
+   "last_date": "2026-12-09"
+  }
+ },
+ "rules": {
+  "correction_pct": -10,
+  "bear_pct": -20,
+  "bull_rebound_pct": 20,
+  "alert": {
+   "below_sma200_days": 3,
+   "vix_level": 25,
+   "sma50_below_sma200": true,
+   "exit_calm_days": 3
+  },
+  "vix": {
+   "calm_max": 20,
+   "fear_min": 30
+  },
+  "credit": {
+   "level_pct": 5.0,
+   "change_20d_pp": 1.0
+  }
+ }
+}
