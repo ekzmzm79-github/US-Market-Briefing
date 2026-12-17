@@ -371,11 +371,11 @@
  },
  {
   "peak_date": "2026-10-06",
-  "trough_date": "2026-12-14",
-  "end_date": "2026-12-14",
+  "trough_date": "2026-12-15",
+  "end_date": "2026-12-16",
   "ongoing": true,
-  "depth_cycle": -10.67,
-  "dd_ath_at_trough": -10.67,
+  "depth_cycle": -11.84,
+  "dd_ath_at_trough": -11.84,
   "reached_bear": false,
   "ammo_tiers_hit": 0
  }
