@@ -1,5 +1,5 @@
 {
- "generated_at_kst": "2026-12-19T09:53+09:00",
+ "generated_at_kst": "2026-12-19T11:07+09:00",
  "as_of": "2026-12-18",
  "state": {
   "current": "경계",
@@ -54,12 +54,6 @@
   "date": "2026-12-18"
  },
  "macro": {
-  "us10y": {
-   "value": 4.99,
-   "date": "2026-12-17",
-   "chg_20d": -0.08,
-   "chg_1d": 0.09
-  },
   "us2y": {
    "value": 4.81,
    "date": "2026-12-17",
@@ -71,6 +65,13 @@
    "date": "2026-12-18",
    "chg_20d": 2.446,
    "chg_1d": 0.369
+  },
+  "us10y": {
+   "value": 4.99,
+   "date": "2026-12-17",
+   "chg_20d": -0.08,
+   "chg_1d": 0.09,
+   "stale": true
   },
   "spread_10y2y": {
    "value": 0.18,
@@ -309,9 +310,8 @@
    "last_date": "2026-12-18"
   },
   "us10y": {
-   "ok": true,
-   "source": "FRED",
-   "last_date": "2026-12-17"
+   "ok": false,
+   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10: HTTP Error 403: Forbidden"
   },
   "us2y": {
    "ok": true,

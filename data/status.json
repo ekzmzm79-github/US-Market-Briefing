@@ -1,8 +1,9 @@
 {
  "ok": true,
- "at_kst": "2026-12-19T09:53+09:00",
+ "at_kst": "2026-12-19T11:07+09:00",
  "as_of": "2026-12-18",
  "failed_sources": [
+  "us10y",
   "spread_10y2y",
   "hy_spread"
  ]
