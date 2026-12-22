@@ -1,39 +1,39 @@
 {
- "generated_at_kst": "2026-12-19T11:07+09:00",
- "as_of": "2026-12-18",
+ "generated_at_kst": "2026-12-22T11:52+09:00",
+ "as_of": "2026-12-21",
  "state": {
   "current": "경계",
   "since": "2026-12-17",
-  "sessions_in_state": 2,
+  "sessions_in_state": 3,
   "previous": "조정장",
   "reasons": [
-   "200일선 아래 11거래일째"
+   "200일선 아래 12거래일째"
   ]
  },
  "index": {
   "name": "S&P 500",
-  "date": "2026-12-18",
-  "close": 7301.33,
-  "chg_1d_pct": 1.46,
+  "date": "2026-12-21",
+  "close": 7349.16,
+  "chg_1d_pct": 0.66,
   "ath": 7818.93,
   "ath_date": "2026-10-06",
-  "dd_ath": -6.62,
+  "dd_ath": -6.01,
   "new_ath_today": false,
   "cycle_peak": 7818.93,
   "cycle_peak_date": "2026-10-06",
-  "dd_cycle": -6.62,
-  "to_correction_pp": 3.38,
-  "to_bear_pp": 13.38,
+  "dd_cycle": -6.01,
+  "to_correction_pp": 3.99,
+  "to_bear_pp": 13.99,
   "down_streak": 0
  },
  "trend": {
-  "sma50": 7439.02,
-  "sma200": 7379.41,
+  "sma50": 7429.77,
+  "sma200": 7382.46,
   "above_sma50": false,
-  "sma50_streak": 35,
+  "sma50_streak": 36,
   "above_sma200": false,
-  "sma200_streak": 11,
-  "gap_sma200_pct": -1.06,
+  "sma200_streak": 12,
+  "gap_sma200_pct": -0.45,
   "sma50_above_sma200": true,
   "last_cross": {
    "type": "골든크로스",
@@ -41,76 +41,73 @@
   }
  },
  "momentum": {
-  "rsi14": 52.0,
-  "macd": -90.53,
-  "macd_signal": -101.07,
-  "macd_hist": 10.54,
-  "adx14": 33.1
+  "rsi14": 53.9,
+  "macd": -68.63,
+  "macd_signal": -94.58,
+  "macd_hist": 25.95,
+  "adx14": 31.0
  },
  "volatility": {
-  "vix": 17.39,
+  "vix": 17.0,
   "band": "평온",
-  "chg_1d": -2.99,
-  "date": "2026-12-18"
+  "chg_1d": -0.39,
+  "date": "2026-12-21"
  },
  "macro": {
+  "us10y": {
+   "value": 4.98,
+   "date": "2026-12-18",
+   "chg_20d": -0.06,
+   "chg_1d": -0.01
+  },
   "us2y": {
    "value": 4.81,
-   "date": "2026-12-17",
-   "chg_20d": 0.01,
-   "chg_1d": 0.1
-  },
-  "dxy": {
-   "value": 106.441,
    "date": "2026-12-18",
-   "chg_20d": 2.446,
-   "chg_1d": 0.369
-  },
-  "us10y": {
-   "value": 4.99,
-   "date": "2026-12-17",
-   "chg_20d": -0.08,
-   "chg_1d": 0.09,
-   "stale": true
+   "chg_20d": 0.05,
+   "chg_1d": 0.0
   },
   "spread_10y2y": {
-   "value": 0.18,
-   "date": "2026-12-17",
-   "chg_20d": -0.09,
+   "value": 0.16,
+   "date": "2026-12-21",
+   "chg_20d": -0.13,
    "chg_1d": -0.01,
-   "inverted": false,
-   "stale": true
+   "inverted": false
   },
   "hy_spread": {
-   "value": 3.89,
-   "date": "2026-12-16",
-   "chg_20d": 0.42,
-   "chg_1d": -0.02,
-   "warning": false,
-   "stale": true
+   "value": 3.65,
+   "date": "2026-12-18",
+   "chg_20d": -0.11,
+   "chg_1d": -0.06,
+   "warning": false
+  },
+  "dxy": {
+   "value": 106.262,
+   "date": "2026-12-21",
+   "chg_20d": 2.362,
+   "chg_1d": -0.026
   }
  },
  "ammo": {
   "basis": "ath",
-  "drawdown": -6.62,
+  "drawdown": -6.01,
   "tiers": [
    {
     "drawdown_pct": -20,
     "share": "1/3",
     "reached": false,
-    "distance_pp": 13.38
+    "distance_pp": 13.99
    },
    {
     "drawdown_pct": -30,
     "share": "1/3",
     "reached": false,
-    "distance_pp": 23.38
+    "distance_pp": 23.99
    },
    {
     "drawdown_pct": -40,
     "share": "나머지",
     "reached": false,
-    "distance_pp": 33.38
+    "distance_pp": 33.99
    }
   ],
   "reached_count": 0,
@@ -118,19 +115,10 @@
    "drawdown_pct": -20,
    "share": "1/3",
    "reached": false,
-   "distance_pp": 13.38
+   "distance_pp": 13.99
   }
  },
  "sessions": [
-  {
-   "date": "2026-12-07",
-   "close": 7222.54,
-   "chg_pct": -1.02,
-   "state": "정상",
-   "dd_cycle": -7.63,
-   "dd_ath": -7.63,
-   "vix": 23.26
-  },
   {
    "date": "2026-12-08",
    "close": 7257.08,
@@ -211,21 +199,18 @@
    "dd_cycle": -6.62,
    "dd_ath": -6.62,
    "vix": 17.39
+  },
+  {
+   "date": "2026-12-21",
+   "close": 7349.16,
+   "chg_pct": 0.66,
+   "state": "경계",
+   "dd_cycle": -6.01,
+   "dd_ath": -6.01,
+   "vix": 17.0
   }
  ],
  "recent_changes": [
-  {
-   "date": "2026-11-20",
-   "what": "상태",
-   "from": "경계",
-   "to": "조정장"
-  },
-  {
-   "date": "2026-11-20",
-   "what": "VIX 구간",
-   "from": "보통",
-   "to": "공포"
-  },
   {
    "date": "2026-11-23",
    "what": "상태",
@@ -297,34 +282,37 @@
   "index": {
    "ok": true,
    "source": "Yahoo Finance",
-   "last_date": "2026-12-18"
+   "last_date": "2026-12-21"
   },
   "vix": {
    "ok": true,
    "source": "Yahoo Finance",
-   "last_date": "2026-12-18"
+   "last_date": "2026-12-21"
   },
   "dxy": {
    "ok": true,
    "source": "Yahoo Finance",
-   "last_date": "2026-12-18"
+   "last_date": "2026-12-21"
   },
   "us10y": {
-   "ok": false,
-   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10: HTTP Error 403: Forbidden"
+   "ok": true,
+   "source": "FRED",
+   "last_date": "2026-12-18"
   },
   "us2y": {
    "ok": true,
    "source": "FRED",
-   "last_date": "2026-12-17"
+   "last_date": "2026-12-18"
   },
   "spread_10y2y": {
-   "ok": false,
-   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y: HTTP Error 403: Forbidden"
+   "ok": true,
+   "source": "FRED",
+   "last_date": "2026-12-21"
   },
   "hy_spread": {
-   "ok": false,
-   "error": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2: HTTP Error 403: Forbidden"
+   "ok": true,
+   "source": "FRED",
+   "last_date": "2026-12-18"
   }
  },
  "rules": {
