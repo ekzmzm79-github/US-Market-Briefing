@@ -1,39 +1,39 @@
 {
- "generated_at_kst": "2026-12-23T12:18+09:00",
- "as_of": "2026-12-22",
+ "generated_at_kst": "2026-12-24T10:52+09:00",
+ "as_of": "2026-12-23",
  "state": {
   "current": "경계",
   "since": "2026-12-17",
-  "sessions_in_state": 4,
+  "sessions_in_state": 5,
   "previous": "조정장",
   "reasons": [
-   "200일선 아래 13거래일째"
+   "200일선 아래 14거래일째"
   ]
  },
  "index": {
   "name": "S&P 500",
-  "date": "2026-12-22",
-  "close": 7318.07,
-  "chg_1d_pct": -0.42,
+  "date": "2026-12-23",
+  "close": 7378.44,
+  "chg_1d_pct": 0.82,
   "ath": 7818.93,
   "ath_date": "2026-10-06",
-  "dd_ath": -6.41,
+  "dd_ath": -5.63,
   "new_ath_today": false,
   "cycle_peak": 7818.93,
   "cycle_peak_date": "2026-10-06",
-  "dd_cycle": -6.41,
-  "to_correction_pp": 3.59,
-  "to_bear_pp": 13.59,
-  "down_streak": 1
+  "dd_cycle": -5.63,
+  "to_correction_pp": 4.37,
+  "to_bear_pp": 14.37,
+  "down_streak": 0
  },
  "trend": {
-  "sma50": 7419.99,
-  "sma200": 7385.07,
+  "sma50": 7411.45,
+  "sma200": 7388.06,
   "above_sma50": false,
-  "sma50_streak": 37,
+  "sma50_streak": 38,
   "above_sma200": false,
-  "sma200_streak": 13,
-  "gap_sma200_pct": -0.91,
+  "sma200_streak": 14,
+  "gap_sma200_pct": -0.13,
   "sma50_above_sma200": true,
   "last_cross": {
    "type": "골든크로스",
@@ -41,73 +41,73 @@
   }
  },
  "momentum": {
-  "rsi14": 52.4,
-  "macd": -53.16,
-  "macd_signal": -86.3,
-  "macd_hist": 33.13,
-  "adx14": 29.4
+  "rsi14": 54.9,
+  "macd": -35.63,
+  "macd_signal": -76.16,
+  "macd_hist": 40.53,
+  "adx14": 27.4
  },
  "volatility": {
-  "vix": 17.35,
+  "vix": 15.68,
   "band": "평온",
-  "chg_1d": 0.35,
-  "date": "2026-12-22"
+  "chg_1d": -1.67,
+  "date": "2026-12-23"
  },
  "macro": {
   "us10y": {
    "value": 5.02,
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "chg_20d": 0.1,
-   "chg_1d": 0.04
+   "chg_1d": 0.0
   },
   "us2y": {
-   "value": 4.86,
-   "date": "2026-12-21",
-   "chg_20d": 0.23,
-   "chg_1d": 0.05
+   "value": 4.85,
+   "date": "2026-12-22",
+   "chg_20d": 0.22,
+   "chg_1d": -0.01
   },
   "spread_10y2y": {
    "value": 0.17,
-   "date": "2026-12-22",
-   "chg_20d": -0.12,
-   "chg_1d": 0.01,
+   "date": "2026-12-23",
+   "chg_20d": -0.11,
+   "chg_1d": 0.0,
    "inverted": false
   },
   "hy_spread": {
-   "value": 3.57,
-   "date": "2026-12-21",
-   "chg_20d": -0.06,
-   "chg_1d": -0.08,
+   "value": 3.58,
+   "date": "2026-12-22",
+   "chg_20d": -0.14,
+   "chg_1d": 0.01,
    "warning": false
   },
   "dxy": {
-   "value": 106.19,
-   "date": "2026-12-22",
-   "chg_20d": 1.793,
-   "chg_1d": 0.028
+   "value": 106.299,
+   "date": "2026-12-23",
+   "chg_20d": 2.398,
+   "chg_1d": 0.178
   }
  },
  "ammo": {
   "basis": "ath",
-  "drawdown": -6.41,
+  "drawdown": -5.63,
   "tiers": [
    {
     "drawdown_pct": -20,
     "share": "1/3",
     "reached": false,
-    "distance_pp": 13.59
+    "distance_pp": 14.37
    },
    {
     "drawdown_pct": -30,
     "share": "1/3",
     "reached": false,
-    "distance_pp": 23.59
+    "distance_pp": 24.37
    },
    {
     "drawdown_pct": -40,
     "share": "나머지",
     "reached": false,
-    "distance_pp": 33.59
+    "distance_pp": 34.37
    }
   ],
   "reached_count": 0,
@@ -115,19 +115,10 @@
    "drawdown_pct": -20,
    "share": "1/3",
    "reached": false,
-   "distance_pp": 13.59
+   "distance_pp": 14.37
   }
  },
  "sessions": [
-  {
-   "date": "2026-12-09",
-   "close": 7258.07,
-   "chg_pct": 0.01,
-   "state": "경계",
-   "dd_cycle": -7.17,
-   "dd_ath": -7.17,
-   "vix": 20.73
-  },
   {
    "date": "2026-12-10",
    "close": 7046.57,
@@ -208,6 +199,15 @@
    "dd_cycle": -6.41,
    "dd_ath": -6.41,
    "vix": 17.35
+  },
+  {
+   "date": "2026-12-23",
+   "close": 7378.44,
+   "chg_pct": 0.82,
+   "state": "경계",
+   "dd_cycle": -5.63,
+   "dd_ath": -5.63,
+   "vix": 15.68
   }
  ],
  "recent_changes": [
@@ -270,37 +270,37 @@
   "index": {
    "ok": true,
    "source": "Yahoo Finance",
-   "last_date": "2026-12-22"
+   "last_date": "2026-12-23"
   },
   "vix": {
    "ok": true,
    "source": "Yahoo Finance",
-   "last_date": "2026-12-22"
+   "last_date": "2026-12-23"
   },
   "dxy": {
    "ok": true,
    "source": "Yahoo Finance",
-   "last_date": "2026-12-22"
+   "last_date": "2026-12-23"
   },
   "us10y": {
    "ok": true,
    "source": "FRED",
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-22"
   },
   "us2y": {
    "ok": true,
    "source": "FRED",
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-22"
   },
   "spread_10y2y": {
    "ok": true,
    "source": "FRED",
-   "last_date": "2026-12-22"
+   "last_date": "2026-12-23"
   },
   "hy_spread": {
    "ok": true,
    "source": "FRED",
-   "last_date": "2026-12-21"
+   "last_date": "2026-12-22"
   }
  },
  "rules": {
