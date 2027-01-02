@@ -1,5 +1,5 @@
 {
- "generated_at_kst": "2027-01-01T12:48+09:00",
+ "generated_at_kst": "2027-01-02T11:11+09:00",
  "as_of": "2026-12-31",
  "state": {
   "current": "경계",
@@ -82,10 +82,10 @@
    "warning": false
   },
   "dxy": {
-   "value": 107.447,
+   "value": 107.44,
    "date": "2026-12-31",
-   "chg_20d": 2.487,
-   "chg_1d": 0.418
+   "chg_20d": 2.48,
+   "chg_1d": 0.411
   }
  },
  "ammo": {
